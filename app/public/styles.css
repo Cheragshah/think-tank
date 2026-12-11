@@ -169,6 +169,10 @@ button { font: inherit; cursor: pointer; }
 .stage.live .seat.speaking { filter: none; z-index: 25 !important; }
 .stage.live .seat.addressed { filter: brightness(.9); }
 .seat.speaking .bust { animation: talk 1.6s ease-in-out infinite; }
+/* Photo-only seats (real portraits) stay still; only the original cartoon
+   busts move. The app marks these with .seat.photo when a seat has only a
+   base portrait frame and no open/mid/blink variants. */
+.seat.photo .bust { animation: none !important; transform: none !important; }
 @keyframes talk {
   0%, 100% { transform: translateY(0) rotate(0); }
   25% { transform: translateY(-3px) rotate(-1.2deg); }

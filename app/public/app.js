@@ -183,11 +183,16 @@ function renderSeats(keys) {
   if (want.join() === state.table.join() && $("#seats").children.length) return;
   state.table = want;
   const seats = want.map((k) => state.byKey[k]);
-  $("#seats").innerHTML = seats.map((s, i) => `
-    <div class="seat" id="seat-${s.key}" data-seat="${s.key}" style="--d:-${(i * 1.7) % 6}s" tabindex="0" role="button" aria-label="${esc(s.name)}, ${esc(s.pillar)}. Open card.">
+  $("#seats").innerHTML = seats.map((s, i) => {
+    const p = s.portraits || {};
+    const isPhoto = p.base && !p.open && !p.mid && !p.blink;
+    const seatCls = isPhoto ? "seat photo" : "seat";
+    return `
+    <div class="${seatCls}" id="seat-${s.key}" data-seat="${s.key}" style="--d:-${(i * 1.7) % 6}s" tabindex="0" role="button" aria-label="${esc(s.name)}, ${esc(s.pillar)}. Open card.">
       <div class="think" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="bust" data-shape="base">${SHAPES.map((sh) => `<img class="${sh}" src="${portrait(s.key, sh)}" alt="" draggable="false">`).join("")}</div>
-    </div>`).join("");
+    </div>`;
+  }).join("");
   $("#plates").innerHTML = seats.map((s) => `
     <div class="nameplate" id="plate-${s.key}" data-seat="${s.key}">
       <b>${esc(s.short === "Gary V" ? "Gary V" : s.name)}</b>

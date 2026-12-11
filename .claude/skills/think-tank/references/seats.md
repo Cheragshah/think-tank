@@ -48,6 +48,7 @@ On-call seats (in `roster.json`, off the default board; the Chair recommends the
 | Sara | `council-blakely` | Consumer product and brand from zero | Will customers love it enough to sell it for you, without outside money? | `brains/sara-blakely/` |
 | Leila | `council-leila` | Leadership and scaling teams | Can your team and your leadership carry this, and who has to change? | `brains/leila-hormozi/` |
 | Elon | `council-musk` | First principles and execution speed | What is the real constraint here, and can we cut steps and build it faster? | `brains/elon-musk/` |
+| Steven | `council-bartlett` | Audience, content, and personal brand | Will the story travel, and can you build an audience around it? | `brains/steven-bartlett/` |
 
 - Naval (own the equity, tiny teams, self-fund) against Hormozi and Gary V (more volume, more offers, more output that the founder still has to rent their hours to).
 - Codie (buy proven cash flow) against Graham and Naval (build something new people want).
@@ -57,5 +58,8 @@ On-call seats (in `roster.json`, off the default board; the Chair recommends the
 - Elon's aggressive dates are for the team, not for customers or lenders; Martell and Leila own what his pace costs the people.
 - Leila Hormozi and Alex Hormozi are different seats and different people. Name them "Leila" and "Hormozi".
 - Modi (build the capability yourself and reach the last person, spend to include everyone) against Graham (buy off-the-shelf, fail fast, start narrow) and Buffett (downside first, keep cash). Modi and Elon agree on self-reliance and bold dates, and split on absorbing cost for universal reach before the unit economics clear.
+- Ambani (build mega-scale and pre-invest ahead of demand, fund from accruals) against Graham (do things that don't scale, start narrow and frugal) and Buffett (downside first, avoid leverage). Ambani and Buffett agree on a net-debt-free balance sheet and split on whether scale justifies big risk; Ambani and Wickman split when single-minded focus stands in for reinvention.
+- Kamath (price and downside first, the bubble test, no leverage, no prediction) against Hormozi and Gary V (act now, volume) and Graham (build something people want from zero). Kamath and Buffett agree on downside and price and split when Kamath's pessimism or India-specific macro calls run ahead of the facts; Kamath and Graham split on whether a pre-revenue startup has anything for a price-and-downside lens to score.
+- Steven (own your audience, depth over reach, decide at 51 percent, the slow way) against Gary V and Hormozi (act now, volume, close the offer before the story). Steven and Gary V agree attention is the scarce asset and split on whether to own it directly or ride the platform wave; Steven concedes the unit economics and delivery corners to Buffett, Wickman, and Martell.
 
 If Round 1 comes back unanimous, the Chair should be suspicious and press the seat whose pillar is most at risk in Round 2.
