@@ -80,6 +80,51 @@ Everything mutable lives on `/data`:
 
 The image seeds this data on first boot. If you add new core seats or portraits to a later image, an existing disk will not merge them automatically. Delete the disk (or copy the new files into it) to reseed.
 
-## Vercel
+## Vercel (read-only viewer)
 
-If you want a public demo on Vercel, deploy a **viewer-only** build: precompute `seats` and `sessions` JSON, copy the portraits and example sessions, and disable chat, add-leader, and deep research. Do not deploy the current server to Vercel and expect the chat or builds to work.
+Vercel runs the room as a **viewer**: every seat with its cartoon portraits, plus the example councils that ship in `sessions/`, replaying exactly as they do locally. Chat, adding a leader, and deep research are disabled, because Vercel functions have no writable disk and no `opencode` process.
+
+You do not need a Vercel CLI or a build server. The repo already contains:
+
+- `vercel.json`: static output from `public/`, with `/api/*` and `/healthz` rewired to one function
+- `api/index.mjs`: the read-only API (seats, sessions, usage, health)
+- `scripts/vercel-build.mjs`: copies `app/public` to `public/`, then bakes the roster, portraits, and example sessions into `api/_data/` at build time
+
+### One-time setup
+
+1. The code is already on GitHub at `https://github.com/Cheragshah/think-tank`. If you fork or copy it, push to your own repo first.
+2. Go to [vercel.com/new](https://vercel.com/new) and sign in with GitHub.
+3. Click **Import** beside the `think-tank` repo. (If it is not listed, click **Adjust GitHub App Permissions** and grant access.)
+4. On the configure screen, leave everything at the defaults. `vercel.json` supplies the build step (`npm run vercel:build`) and the output directory (`public`), so there is nothing to type:
+   - Framework Preset: **Other**
+   - Root Directory: leave as is
+   - Environment Variables: none required
+5. Click **Deploy**. The first build takes about a minute.
+6. Open the `https://<project>.vercel.app` URL. The newest example council starts playing; **Past sessions** lists the rest.
+
+Every push to `main` redeploys automatically.
+
+### What works and what does not
+
+| Works on Vercel | Needs the full app (Render or local) |
+|---|---|
+| The room, all 19 seats, cartoon portraits | Chat with the Chair |
+| Replaying saved councils, PDF download | Starting a new council |
+| Leaders list and each seat's board | Adding a leader by name / deep research |
+| `/healthz` | Session saving, live streaming |
+
+The page shows a **Read-only room** bar so visitors know why the chat button is absent.
+
+### Password protection
+
+Vercel serves `app/public` from its CDN, so an app-level Basic Auth gate cannot cover the static files. If the demo should not be public, use Vercel's **Deployment Protection** (Project → Settings → Deployment Protection) or keep the repo private.
+
+### Preview locally before deploying
+
+```bash
+npm run vercel:build
+COUNCIL_RUNNER=viewer npm start
+```
+
+Open http://localhost:4730. That is the same view Vercel serves, without the serverless layer.
+

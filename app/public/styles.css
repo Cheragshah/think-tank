@@ -51,6 +51,19 @@ button { font: inherit; cursor: pointer; }
 .brand-logo { height: 30px; width: auto; display: block; }
 .brand-rule { width: 1px; height: 24px; background: var(--hairline-strong); }
 .brand-name { font: 600 16px/1.1 var(--font-display); color: var(--ink); letter-spacing: -0.03em; }
+
+/* read-only hosted demo: the Vercel build has no OpenCode CLI and no writable disk */
+.viewer-bar {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline;
+  padding: 9px 24px; font-size: 12.5px; line-height: 1.4;
+  color: var(--ink-soft); background: var(--accent-soft);
+  border-bottom: 1px solid var(--hairline);
+}
+.viewer-bar span:first-child { color: var(--accent); font-weight: 600; }
+.viewer-bar a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(214, 255, 63, 0.45); }
+.viewer-bar a:hover { color: var(--accent); }
+body.viewer #newBtn { display: none !important; }
+body.viewer .leaders-add { display: none !important; }
 .stepper { display: flex; gap: 2px; list-style: none; margin: 0 auto; padding: 0; }
 .stepper li {
   font-size: 12.5px; font-weight: 500; color: var(--ink-mute);

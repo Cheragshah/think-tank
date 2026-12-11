@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node app/server.mjs",
     "smoke": "node app/scripts/smoke.mjs",
+    "vercel:build": "node scripts/vercel-build.mjs",
     "opencode:sync": "node scripts/sync-opencode-agents.mjs",
     "opencode:check": "node scripts/sync-opencode-agents.mjs --check"
   },

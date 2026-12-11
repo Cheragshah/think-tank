@@ -103,6 +103,7 @@ async function boot() {
   const r = await refreshSeats();
   state.runner = r.runner;
   chatConfigure(r);
+  applyViewerChrome(r);
   if (r.runner === "opencode") connectChat();
   if (r.runner === "api" && !r.hasKey) toast("No ANTHROPIC_API_KEY found in .env. Add it and restart the server.");
   renderSeats(state.board);
@@ -111,15 +112,34 @@ async function boot() {
   new ResizeObserver(() => { layoutStage(); drawLinks(); }).observe($("#stage"));
   startBlinking();
   reset();
+  if (r.runner === "viewer") buildSeatPicker();
   typeIn($("#composer h2"));
   typeIn($("#waiting h2"));
   const ss = await fetch("/api/sessions").then((x) => x.json());
   if (ss.running) attach(ss.running);
   else if (ss.live) attach(ss.live);
+  else if (r.runner === "viewer" && ss.sessions?.length) replay(ss.sessions[0].id);
   refreshUsage();
   setInterval(watchForLive, 2500);
   setInterval(tickWait, 1000);
   setInterval(refreshLeaders, 15000);
+}
+
+// The hosted demo (and any room without the OpenCode CLI) is read-only: it replays
+// finished councils instead of convening new ones. Say that once, up front, and
+// point people at the local install when they want to run their own.
+function applyViewerChrome(r) {
+  if (r.runner !== "viewer") return;
+  document.body.classList.add("viewer");
+  if (document.querySelector(".viewer-bar")) return;
+  const bar = document.createElement("div");
+  bar.className = "viewer-bar";
+  bar.innerHTML = `<span>Read-only room.</span> <a href="https://github.com/Cheragshah/think-tank#readme" target="_blank" rel="noreferrer">Run Think Tank locally</a> <span>with OpenCode to convene your own council or add a leader. Past councils replay here.</span>`;
+  document.querySelector(".topbar").after(bar);
+  const code = document.querySelector("#waiting code");
+  if (code) code.hidden = true;
+  const note = document.querySelector(".leaders-note");
+  if (note) note.textContent = "Every seat is built from public work. This demo is read-only; run Think Tank locally to add a leader or start a council.";
 }
 
 // The roster (every seat, plus the default board) comes from the skill's roster.json.
