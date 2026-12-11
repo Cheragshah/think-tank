@@ -25,19 +25,19 @@ Those seven are the **default board**. Five more advisors are on call, and the C
 | Sara Blakely | Consumer product and brand from zero | Will customers love it enough to sell it for you, without outside money? |
 | Elon Musk | First principles and execution speed | What is the real constraint here, and can we cut steps and build it faster? |
 
-Seven new seats are installed on call and appear in the picker. **Modi's full source-backed brain is built.** The other six are **provisional** while their builds finish:
+Seven newer seats are installed on call and appear in the picker. All seven have a full source-backed brain:
 
-| Seat | Pillar | The question they own |
-|---|---|---|
-| Narendra Modi | Political leadership and national-scale execution | Can this be executed at scale, and what does it do to your political and regulatory capital? |
-| Mukesh Ambani | Scale, capital, and conglomerate strategy | Can this scale, and what does it do to capital and regulatory risk? |
-| Nikhil Kamath | Investing and capital allocation | Is this a good business at this price, and what is the downside? |
-| Steven Bartlett | Audience, content, and personal brand | Will the story travel, and can you build an audience around it? |
-| Tony Robbins | Performance, influence, and sales psychology | What is the psychological blocker, and how do you move people to action? |
-| Joe Dispenza | Mindset, identity, and behavior change | What identity and belief is driving this, and how do you change it? |
-| John Demartini | Values, human behavior, and decision-making | What does your value hierarchy say, and what are you not seeing? |
+| Seat | Pillar | The question they own | Sources |
+|---|---|---|---|
+| Narendra Modi | Political leadership and national-scale execution | Can this be executed at scale, and what does it do to your political and regulatory capital? | 50 |
+| Mukesh Ambani | Scale, capital, and conglomerate strategy | Can this scale, and what does it do to capital and regulatory risk? | 25 |
+| Nikhil Kamath | Investing and capital allocation | Is this a good business at this price, and what is the downside? | 26 |
+| Steven Bartlett | Audience, content, and personal brand | Will the story travel, and can you build an audience around it? | 37 |
+| Tony Robbins | Performance, influence, and sales psychology | What is the psychological blocker, and how do you move people to action? | 35 |
+| Joe Dispenza | Mindset, identity, and behavior change | What identity and belief is driving this, and how do you change it? | 33 |
+| John Demartini | Values, human behavior, and decision-making | What does your value hierarchy say, and what are you not seeing? | 68 |
 
-The picker marks each unfinished seat **building**. A standard-depth build runs in the background and replaces the provisional brain, agent, and roster entry when it finishes. Reload the room after a build completes to see the finished seat.
+A seat is **provisional** only while its build is running: the picker marks it **building**, and the finished brain, agent and roster entry replace it when the build lands. Reload the room after a build completes to see the finished seat.
 
 New leaders get a **real photo avatar** automatically. The room looks for a public photo on Wikipedia/Wikimedia, crops it into a square avatar, and shows the actual person instead of a drawn placeholder. If Wikipedia has no photo, the deep build finds an official photo during the portrait step. Add `KIE_AI_API_KEY` if you want the original cartoon treatment. The photo sources are listed in `app/public/portraits/CREDITS.md`.
 

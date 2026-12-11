@@ -1,5 +1,74 @@
-# Sources
+# Sources: John Demartini
 
-Provisional. Full source table pending. Leads: Books, seminars, long interviews, and talks where he is the main speaker.
+68 sources, including 54 official articles and 14 interview pages or transcripts, published 2020 to 2026. The 310,293 fetched words include host speech, summaries, navigation and other page text, not just Demartini's words. Interview publication dates may differ from recording dates; S056 and S059 republish older conversations. These sources document his views, not independent proof of his claims.
 
-The standard build will replace this file with a dated source list and ids.
+Format: id | title | url | date | words
+
+- S001 | Applying Your Highest, Core, Intrinsic Values in The Workplace | https://drdemartini.com/blog/values-in-the-workplace | 2025-08-28 | 2493
+- S002 | The Incredible Value of Values - Demartini Blog | https://drdemartini.com/blog/the-incredible-value-of-values | 2022-02-02 | 2576
+- S003 | Core Values - Demartini Blog | https://drdemartini.com/blog/core-values | 2021-05-06 | 2387
+- S004 | Your ONE True, Highest, Most Intrinsic Value Versus Your Many Derivative Values | https://drdemartini.com/blog/your-one-true-highest-most-intrinsic-value-versus-your-many-derivative-values | 2022-10-21 | 3395
+- S005 | The Psychology of Priority - Demartini Blog | https://drdemartini.com/blog/psychology-of-priority | 2024-11-01 | 3403
+- S006 | How to Know if You're Making the Wisest Decision - Demartini Blog | https://drdemartini.com/blog/how-to-know-if-youre-making-the-wisest-decision | 2024-10-18 | 2685
+- S007 | Since You Are the Creator of Your Life: It is wise to Co-Fashion Your Life According to Your Highest Values | https://drdemartini.com/blog/you-are-the-creator-of-your-life | 2026-02-27 | 2558
+- S008 | Finding Your Purpose - Demartini Blog | https://drdemartini.com/blog/finding-your-purpose | 2026-06-19 | 2638
+- S009 | Are Your Beliefs Actually Yours? - Demartini Blog | https://drdemartini.com/blog/are-your-beliefs-actually-yours | 2026-11-27 | 2128
+- S010 | Why Motivation Doesn't Work - Demartini Blog | https://drdemartini.com/blog/why-motivation-doesnt-work | 2021-10-29 | 3031
+- S011 | How To Develop Self-Discipline and Inner Strength That Lasts | https://drdemartini.com/blog/how-to-develop-self-discipline-and-inner-strength-that-lasts | 2021-07-09 | 2532
+- S012 | Applying The Demartini Method in The Workplace - Demartini Blog | https://drdemartini.com/blog/applying-the-demartini-method-in-the-workplace | 2026-11-06 | 2679
+- S013 | Understanding Human Behavior - Demartini Blog | https://drdemartini.com/blog/understanding-human-behavior | 2026-09-18 | 3073
+- S014 | Break Through Black and White Thinking And Rewire Your Brain | https://drdemartini.com/blog/black-and-white-thinking | 2025-08-22 | 2879
+- S015 | Emotional Alchemy: Turning Polarized Emotions into Growth Opportunities | https://drdemartini.com/blog/emotional-alchemy | 2025-12-19 | 2751
+- S016 | How Perceptions Shape Your Reality - Demartini Blog | https://drdemartini.com/blog/how-perceptions-shape-your-reality | 2025-09-26 | 2409
+- S017 | Understanding Your Shadow - Demartini Blog | https://drdemartini.com/blog/understanding-your-shadow | 2025-11-07 | 2896
+- S018 | Revealing The Truth About Human Traits - Demartini Blog | https://drdemartini.com/blog/the-truth-about-human-traits | 2025-11-21 | 2560
+- S019 | Is Living without Judgment possible? - Demartini Blog | https://drdemartini.com/blog/is-living-without-judgment-possible | 2026-09-25 | 1821
+- S020 | The Blame Game - Demartini Blog | https://drdemartini.com/blog/the-blame-game | 2025-05-23 | 2721
+- S021 | Beyond Blame - Demartini Blog | https://drdemartini.com/blog/beyond-blame | 2025-02-07 | 3159
+- S022 | How to Manage Emotions - Demartini Blog | https://drdemartini.com/blog/how-to-manage-emotions | 2023-07-28 | 2986
+- S023 | The Myth of Positivity / Breaking the Illusion - Demartini Blog | https://drdemartini.com/blog/positive-thinking-breaking-the-illusion | 2022-03-22 | 1465
+- S024 | A Quality Life Demands Quality Questions - Demartini Blog | https://drdemartini.com/blog/quality-life-demands-quality-questions | 2021-10-29 | 3217
+- S025 | The Mirror of Truth and The Concourse of Wisdom - Demartini Blog | https://drdemartini.com/blog/the-mirror-of-truth | 2021-10-26 | 2074
+- S026 | The Difference Between Emotional Reactions vs Self-Governed Actions | https://drdemartini.com/blog/the-difference-between-reactions-vs-self-governed-action | 2022-10-08 | 2918
+- S027 | Understanding The Team Dynamics at Work - Demartini Blog | https://drdemartini.com/blog/understanding-team-dynamics-at-work | 2026-04-16 | 2680
+- S028 | How to Activate Greater Leadership in Your Teams - Demartini Blog | https://drdemartini.com/blog/how-to-activate-greater-leadership-in-your-team | 2026-03-13 | 2748
+- S029 | Life Mastery Through Sustainable Fair Exchange - Demartini Blog | https://drdemartini.com/blog/life-mastery-through-sustainable-fair-exchange | 2026-03-20 | 1988
+- S030 | Pay Yourself First - Demartini Blog | https://drdemartini.com/blog/pay-yourself-first | 2026-04-03 | 2775
+- S031 | How to Get Out of Debt - Demartini Blog | https://drdemartini.com/blog/how-to-get-out-of-debt | 2025-05-02 | 3036
+- S032 | The Power of Saying No to Low Priorities to Reclaim Your Time and Energy | https://drdemartini.com/blog/saying-no | 2025-04-18 | 2586
+- S033 | How to Come Back After Feeling Burned Out - Demartini Blog | https://drdemartini.com/blog/how-to-come-back-after-feeling-burned-out | 2025-06-20 | 2964
+- S034 | How To Build An Inspired Coaching Business - Demartini Blog | https://drdemartini.com/blog/how-to-build-an-inspired-coaching-business | 2024-08-16 | 3301
+- S035 | Adapt To AI - Demartini Blog | https://drdemartini.com/blog/adapt-to-ai | 2023-11-15 | 3039
+- S036 | Business Tips for Small Business Owners - Demartini Blog | https://drdemartini.com/blog/business-tips-for-small-business-owners | 2021-11-19 | 3001
+- S037 | Employee Engagement Pays The Greatest Dividends - Demartini Blog | https://drdemartini.com/blog/employee-engagement | 2021-11-05 | 902
+- S038 | Entitlement Vs Real Value In The Workplace - Demartini Blog | https://drdemartini.com/blog/understanding-entitlement | 2021-11-05 | 860
+- S039 | Activate The Entrepreneur Within Yourself - Demartini Blog | https://drdemartini.com/blog/activate-entrepreneur | 2021-11-05 | 1121
+- S040 | The Single Most Important Element Of Leadership - Demartini Blog | https://drdemartini.com/blog/most-important-element-of-leadership | 2021-10-26 | 690
+- S041 | How to Make Money Using The Law of Fair Exchange - Demartini Blog | https://drdemartini.com/blog/how-to-make-money-using-the-law-of-fair-exchange | 2021-10-26 | 2280
+- S042 | The 80:20 Rule to Give Your Life and Business The Edge - Demartini | https://drdemartini.com/blog/the-80-20-rule-to-give-your-life-and-business-the-edge | 2021-09-27 | 3076
+- S043 | Delegation Sets You Free - Demartini Blog | https://drdemartini.com/blog/delegation-sets-you-free | 2021-03-16 | 2664
+- S044 | A Clear Mission Statement For An Inspiring Business - Demartini Blog | https://drdemartini.com/blog/clear-mission-statement | 2021-05-04 | 777
+- S045 | How To Make One Hell of a Profit and Still Get to Heaven - Demartini | https://drdemartini.com/blog/how-to-make-one-hell-of-a-profit-and-still-get-to-heaven | 2022-04-08 | 3289
+- S046 | Mind Over Money: Breaking Free from Financial Stress and Unlocking Abundance | https://drdemartini.com/blog/mind-over-money-breaking-free-from-financial-stress-and-unlocking-abundance | 2026-10-16 | 2644
+- S047 | My 6 Most Powerful Life Lessons - Demartini Blog | https://drdemartini.com/blog/6-most-powerful-life-lessons | 2024-10-11 | 2627
+- S048 | The Breakthrough Experience - Demartini Blog | https://drdemartini.com/blog/the-breakthrough-experience | 2023-08-11 | 3468
+- S049 | A Powerful Coaching Tool - Demartini Blog | https://drdemartini.com/blog/a-powerful-coaching-tool | 2023-10-09 | 2979
+- S050 | Achieving True Objective Goals: Part 1 - Demartini Blog | https://drdemartini.com/blog/achieving-true-goals | 2021-11-19 | 1724
+- S051 | Achieving True Objective Goals: Part 2 - Demartini Blog | https://drdemartini.com/blog/part-2-achieving-true-objective-goals | 2021-11-19 | 1738
+- S052 | Achieving True Objective Goals: Part 3 - Demartini Blog | https://drdemartini.com/blog/part-3-achieving-true-objective-goals | 2021-11-19 | 2224
+- S053 | Breaking Through Procrastination - Demartini Blog | https://drdemartini.com/blog/breaking-through-procrastination | 2022-10-28 | 2900
+- S054 | The 6 Steps to Living an Inspired and Meaningful Life - Demartini Blog | https://drdemartini.com/blog/6-steps-to-living-a-life-of-inspiration-and-meaning | 2021-11-19 | 2697
+- S055 | Transcript of Living Life By Your True Values | https://ducttapemarketing.com/transcript-living-by-values/ | 2020-02-06 | 5075
+- S056 | Dr. John Demartini: Why Living by Your Values Unlocks an Inspired Life | https://www.wealthbuilders.co.uk/podcast/dr-john-demartini-why-living-by-your-values-unlocks-an-inspired-life | 2025-10-22 | 13159
+- S057 | Interview with Dr. John Demartini: The True Value of Authenticity - An Interview with a Human Behavior and Leadership Development Authority | https://susansly.com/256-the-true-value-of-authenticity-an-interview-with-dr-john-demartini/ | 2022-03-15 | 10541
+- S058 | Studying Human Behavior And Our Greatest Potential With Dr. John Demartini - Diane Hamilton | https://drdianehamilton.com/studying-human-behavior-and-our-greatest-potential-with-dr-john-demartini/ | 2020-09-04 | 10506
+- S059 | Is Suffering Optional? How to Find Meaning, Purpose, and Gratitude in Life - Human Amplified | https://humanamplified.com/blog/is-suffering-optional-finding-meaning-gratitude-purpose | 2026-03-24 | 8749
+- S060 | The Hidden Order of Things with Dr. John Demartini | https://www.getyourselfoptimized.com/the-hidden-order-of-things-with-dr-john-demartini/ | 2025-10-16 | 9849
+- S061 | The Secret Formula For Wealth & Purpose - Change Your Life With Dr. John Demartini / Brian Rose - London Real | https://londonreal.tv/the-secret-formula-for-wealth-purpose-change-your-life-with-dr-john-demartini/ | 2025-09-19 | 30713
+- S062 | Ep. 471 Self-Regulation & Trauma: How Perception Shapes You with Dr. John Demartini | https://www.cynthiathurlow.com/post/ep-471-self-regulation-trauma-how-perception-shapes-you-with-dr-john-demartini | 2025-06-04 | 11614
+- S063 | ep 232 dr john demartini transcript 1 | https://jameswhitt.com/wp-content/uploads/2025/04/Ep-232-Dr-John-Demartini-transcript-1.pdf | 2025 | 13817
+- S064 | Dr. Demartini's PROVEN Strategies for Achieving Your Goals Fast - Liam J Ryan | https://liamjryan.co.uk/dr-demartinis-proven-strategies-for-achieving-your-goals-fast/ | 2024-10-14 | 10059
+- S065 | 307 - Interview With Author and Human Behavior Expert Dr. John Demartini | https://stoic.coffee/blog/307-interview-with-dr-john-demartini/ | 2024-08-04 | 18776
+- S066 | #68 Designing a dream life, Dr. John Demartini, Human Behaviour Expert, Educator & Author - WeCare365 | https://wecare365.com.au/designing-a-dream-life-dr-john-demartini/ | 2024-07-16 | 8988
+- S067 | HIListically Speaking with Hilary Russo: Emotional Intelligence Essentials: How to Achieve Your Goals and Dreams with Dr. John Demartini (56m) | https://castro.fm/episode/oHnspK | 2024-05 | 10852
+- S068 | How to Let Go of Resentment and Get Over Betrayal / The Futur Podcast | https://thefutur.com/podcast/betrayal-resentment-john-demartini | 2026-10-07 | 11383
