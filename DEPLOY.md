@@ -25,7 +25,7 @@ The repo includes `render.yaml`, `Dockerfile`, and `scripts/render-boot.sh`.
    - a health check at `/healthz`
 4. When prompted, set:
    - **APP_PASSWORD**: the shared password for the site
-   - **DEEPSEEK_API_KEY**: the key for the default leader model
+   - **OPENROUTER_API_KEY**: your OpenRouter key, used for the default model (DeepSeek V4 Pro through OpenRouter)
    - **KIE_AI_API_KEY**: optional, for the cartoon portrait pipeline
 5. Deploy. Open the Render URL. The browser asks for:
    - username: `think-tank` (or your `APP_USER`)
@@ -39,9 +39,9 @@ The app listens on Render's `PORT` and `0.0.0.0`. The boot script moves mutable 
 |---|---|
 | `APP_PASSWORD` | Shared password. Leave blank locally. **Required on Render**: the app refuses to start there without it, so nobody can spend your AI credits. |
 | `APP_USER` | Basic Auth username, default `think-tank`. |
-| `LEADER_MODEL` | Model for background deep research, default `deepseek/deepseek-v4-pro`. |
+| `LEADER_MODEL` | Model for background deep research, default on Render `openrouter/deepseek/deepseek-v4-pro`. |
 | `CHAT_MODEL` | Optional. Model for the Chair chat when none is picked in the room. Falls back to `LEADER_MODEL`. |
-| `DEEPSEEK_API_KEY` | Provider key for DeepSeek models. |
+| `OPENROUTER_API_KEY` | OpenRouter key; the default model on Render goes through OpenRouter. To use a DeepSeek key directly, set `DEEPSEEK_API_KEY` and `LEADER_MODEL=deepseek/deepseek-v4-pro` instead. |
 | `KIE_AI_API_KEY` | Optional, for the cartoon portrait pipeline. |
 | `DATA_DIR` | Disk mount, default `/data` in the Docker image. |
 | `COUNCIL_RUNNER` | `opencode` (default when the CLI exists), `viewer`, or `api`. |

@@ -20,8 +20,8 @@ services:
       - key: APP_PASSWORD
         sync: false
       - key: LEADER_MODEL
-        value: deepseek/deepseek-v4-pro
-      - key: DEEPSEEK_API_KEY
+        value: openrouter/deepseek/deepseek-v4-pro
+      - key: OPENROUTER_API_KEY
         sync: false
       - key: KIE_AI_API_KEY
         sync: false
