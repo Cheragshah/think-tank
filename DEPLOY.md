@@ -37,9 +37,10 @@ The app listens on Render's `PORT` and `0.0.0.0`. The boot script moves mutable 
 
 | Variable | Purpose |
 |---|---|
-| `APP_PASSWORD` | Shared password. Leave blank locally; set it for any public deployment. |
+| `APP_PASSWORD` | Shared password. Leave blank locally. **Required on Render**: the app refuses to start there without it, so nobody can spend your AI credits. |
 | `APP_USER` | Basic Auth username, default `think-tank`. |
 | `LEADER_MODEL` | Model for background deep research, default `deepseek/deepseek-v4-pro`. |
+| `CHAT_MODEL` | Optional. Model for the Chair chat when none is picked in the room. Falls back to `LEADER_MODEL`. |
 | `DEEPSEEK_API_KEY` | Provider key for DeepSeek models. |
 | `KIE_AI_API_KEY` | Optional, for the cartoon portrait pipeline. |
 | `DATA_DIR` | Disk mount, default `/data` in the Docker image. |

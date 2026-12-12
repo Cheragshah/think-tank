@@ -14,6 +14,13 @@ const PORT = Number(process.env.PORT) || 4730;
 const HOST = process.env.HOST || (process.env.RENDER || process.env.PORT ? "0.0.0.0" : "127.0.0.1");
 const APP_PASSWORD = process.env.APP_PASSWORD || env("APP_PASSWORD") || "";
 const APP_USER = process.env.APP_USER || env("APP_USER") || "think-tank";
+
+// A hosted room spends the owner's AI credits on every council, so it must not
+// start on Render without the shared password.
+if (process.env.RENDER && !APP_PASSWORD) {
+  console.error("Think Tank: APP_PASSWORD is not set. Set it in the Render dashboard (Environment) and redeploy.");
+  process.exit(1);
+}
 const PUBLIC = path.join(APP_ROOT, "public");
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".ico": "image/x-icon", ".json": "application/json", ".ttf": "font/ttf", ".txt": "text/plain; charset=utf-8" };
 

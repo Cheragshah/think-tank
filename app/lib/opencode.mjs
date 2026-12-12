@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawn, spawnSync } from "node:child_process";
 import { createInterface } from "node:readline";
-import { REPO_ROOT } from "./env.mjs";
+import { REPO_ROOT, env } from "./env.mjs";
 
 const DIRECTIVE = "\n\nGUI run: just run it. Do not ask me questions. Choose the recommended board, state any assumptions, and proceed.";
 
@@ -141,6 +141,9 @@ export function send(message, { model = "", quick = false, seats = [], all = fal
   const prompt = buildPrompt(text, { quick, seats, all, first });
 
   if (model) chat.model = model;
+  // With no pick, use the configured default so a hosted room never falls back
+  // to an OpenCode default it has no key for. Unset locally: OpenCode decides.
+  if (!chat.model) chat.model = env("CHAT_MODEL") || env("LEADER_MODEL") || "";
   chat.running = true;
   chat.error = null;
   chat.startedAt = Date.now();
